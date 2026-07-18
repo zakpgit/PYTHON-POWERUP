@@ -14,6 +14,10 @@ Este projeto é um script de automação (Robotic Process Automation) desenvolvi
 
 ## ⚙️ Como funciona
 
+https://github.com/user-attachments/assets/17b178e3-564a-4a4f-a19e-520a09462727
+
+
+
 1. O script inicializa o navegador de forma automatizada.
 2. Acessa o link do sistema e realiza o login puxando as credenciais seguras de um arquivo `.env` local.
 3. Importa a base de dados do arquivo `produtos.csv`.
